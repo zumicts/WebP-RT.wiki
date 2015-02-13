@@ -1,6 +1,6 @@
 The WebP wrapper can be access by using the `WebPFormat` class in the SDK.  Go ahead and add a using statement for the `webpWrapper` namespace.
 
-The current stable release has the following methods add your disposal for interacting with the format:
+The current stable release has the following methods at your disposal for interacting with the format:
 
 1. ValidateHeadersAsync(`byte[]` input) : `bool`
 2. GetSizeAsync(`byte[]` input) : `Size`
