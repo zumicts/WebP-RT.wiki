@@ -17,7 +17,7 @@ The `ValidateHeadersAsync` method returns true or false each corresponding to th
 The `GetSizeAsync` method return a `Size` with the Width and Height of the image.  It throws an exception if it doesn't have a valid header.
 
 ### Displaying WebP image in the app
-The BRGBA method is good it you want to implement a WebP viewer.  It is not recommended to decode and encode to Jpeg or PNG for this purpose as it is both inefficient and ineffective.  Instead decode to a BRGBA array which then can be display using the `WritableBitmap` class.
+The BRGBA method is good if you want to implement a WebP viewer.  It is not recommended to decode and encode to Jpeg or PNG for this purpose as it is both inefficient and ineffective.  Instead decode to a BRGBA array which then can be display using the `WritableBitmap` class.
 
 Here is how this can be done in C#:
     
